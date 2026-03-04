@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 10, 25, 47;
+  --background-start-rgb: 255, 255, 255;
+  --background-end-rgb: 248, 249, 250;
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: white;
+  overflow-x: hidden;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F8F9FA; 
+}
+::-webkit-scrollbar-thumb {
+  background: #0A192F; 
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #D4AF37; 
+}
+
+/* Utility classes for layout precision */
+.divider-y {
+  border-top: 1px solid rgba(10, 25, 47, 0.1);
+  border-bottom: 1px solid rgba(10, 25, 47, 0.1);
+}
+
+.divider-b {
+  border-bottom: 1px solid rgba(10, 25, 47, 0.1);
+}
+
+.divider-r {
+  border-right: 1px solid rgba(10, 25, 47, 0.1);
+}
+
+/* Text stroke for large background text */
+.text-stroke {
+  -webkit-text-stroke: 1px rgba(10, 25, 47, 0.1);
+  color: transparent;
+}
+
+/* Hide scrollbar for sticky section */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
